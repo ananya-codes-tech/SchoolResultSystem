@@ -79,7 +79,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'school_result_db',
         'USER': 'root',
-        'PASSWORD': '123456',
+        'PASSWORD': 'your_mysql_password',
         'HOST': '127.0.0.1',
         'PORT': '3306',
     }

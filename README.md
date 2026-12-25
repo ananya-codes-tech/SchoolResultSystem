@@ -40,3 +40,22 @@ python manage.py runserver
 ## Database
 
 This project uses **MySQL**.
+
+## Database Configuration
+
+This project uses MySQL.
+
+Create a MySQL database, for example:
+
+```sql
+CREATE DATABASE school_result_db;
+```
+
+Then update the `DATABASES` configuration in `config/settings.py` with your own MySQL username and password.
+
+After configuring the database, run:
+
+```bash
+python manage.py migrate
+python manage.py runserver
+```
